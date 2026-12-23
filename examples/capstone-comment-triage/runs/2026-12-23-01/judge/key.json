@@ -1,0 +1,125 @@
+{
+ "model": "claude-sonnet-5-6",
+ "answers": {
+  "a01__1": {
+   "A": "v2-examples",
+   "B": "v1-rules",
+   "C": "v0-first-draft"
+  },
+  "a01__2": {
+   "A": "v1-rules",
+   "B": "v0-first-draft",
+   "C": "v2-examples"
+  },
+  "a02__1": {
+   "A": "v1-rules",
+   "B": "v0-first-draft",
+   "C": "v2-examples"
+  },
+  "a02__2": {
+   "A": "v1-rules",
+   "B": "v2-examples",
+   "C": "v0-first-draft"
+  },
+  "e01__1": {
+   "A": "v2-examples",
+   "B": "v1-rules",
+   "C": "v0-first-draft"
+  },
+  "e01__2": {
+   "A": "v1-rules",
+   "B": "v0-first-draft",
+   "C": "v2-examples"
+  },
+  "e02__1": {
+   "A": "v1-rules",
+   "B": "v2-examples",
+   "C": "v0-first-draft"
+  },
+  "e02__2": {
+   "A": "v2-examples",
+   "B": "v1-rules",
+   "C": "v0-first-draft"
+  },
+  "e03__1": {
+   "A": "v1-rules",
+   "B": "v2-examples",
+   "C": "v0-first-draft"
+  },
+  "e03__2": {
+   "A": "v1-rules",
+   "B": "v2-examples",
+   "C": "v0-first-draft"
+  },
+  "e04__1": {
+   "A": "v2-examples",
+   "B": "v0-first-draft",
+   "C": "v1-rules"
+  },
+  "e04__2": {
+   "A": "v0-first-draft",
+   "B": "v2-examples",
+   "C": "v1-rules"
+  },
+  "e05__1": {
+   "A": "v1-rules",
+   "B": "v2-examples",
+   "C": "v0-first-draft"
+  },
+  "e05__2": {
+   "A": "v0-first-draft",
+   "B": "v2-examples",
+   "C": "v1-rules"
+  },
+  "f01__1": {
+   "A": "v0-first-draft",
+   "B": "v1-rules",
+   "C": "v2-examples"
+  },
+  "f01__2": {
+   "A": "v1-rules",
+   "B": "v2-examples",
+   "C": "v0-first-draft"
+  },
+  "n01__1": {
+   "A": "v2-examples",
+   "B": "v1-rules",
+   "C": "v0-first-draft"
+  },
+  "n01__2": {
+   "A": "v1-rules",
+   "B": "v0-first-draft",
+   "C": "v2-examples"
+  },
+  "n02__1": {
+   "A": "v0-first-draft",
+   "B": "v1-rules",
+   "C": "v2-examples"
+  },
+  "n02__2": {
+   "A": "v0-first-draft",
+   "B": "v2-examples",
+   "C": "v1-rules"
+  },
+  "n03__1": {
+   "A": "v0-first-draft",
+   "B": "v2-examples",
+   "C": "v1-rules"
+  },
+  "n03__2": {
+   "A": "v2-examples",
+   "B": "v0-first-draft",
+   "C": "v1-rules"
+  },
+  "s01__1": {
+   "A": "v1-rules",
+   "B": "v2-examples",
+   "C": "v0-first-draft"
+  },
+  "s01__2": {
+   "A": "v0-first-draft",
+   "B": "v2-examples",
+   "C": "v1-rules"
+  }
+ }
+}

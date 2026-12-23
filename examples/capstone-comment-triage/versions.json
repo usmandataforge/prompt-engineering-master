@@ -1,0 +1,38 @@
+[
+ {
+  "date": "2026-12-23",
+  "prompt": "v0-first-draft",
+  "version": "0.1.0",
+  "id": "764f23d297d4",
+  "status": "retired",
+  "model": "claude-haiku-5-5",
+  "run": "2026-12-23-02",
+  "score": 77.9,
+  "blocked": false,
+  "note": "First draft. No limit in numbers, no rule for priority, spam or language."
+ },
+ {
+  "date": "2026-12-23",
+  "prompt": "v2-examples",
+  "version": "2.0.0",
+  "id": "d5e32437036b",
+  "status": "candidate",
+  "model": "claude-haiku-5-5",
+  "run": "2026-12-23-02",
+  "score": 94.4,
+  "blocked": false,
+  "note": "Rules shown through five examples. Close second. Answers emoji, rated a case with a cat as normal, copied a claim from its own example."
+ },
+ {
+  "date": "2026-12-23",
+  "prompt": "v1-rules",
+  "version": "1.0.0",
+  "id": "7d97f7ea1ade",
+  "status": "production",
+  "model": "claude-haiku-5-5",
+  "run": "2026-12-23-02",
+  "score": 95.9,
+  "blocked": false,
+  "note": "Written rules in a fixed order. Best score on the 12 known and the 6 unseen cases."
+ }
+]

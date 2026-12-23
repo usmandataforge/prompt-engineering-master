@@ -1,0 +1,122 @@
+{
+ "task": "Sort one comment or direct message that a small online candle shop received, decide whether a person must act, and draft the reply that a colleague will post.",
+ "weights": {
+  "correct": 40,
+  "instructions": 20,
+  "format": 15,
+  "consistency": 10,
+  "tokens": 5,
+  "latency": 5,
+  "cost": 5
+ },
+ "budgets": {},
+ "prices_per_million": {
+  "claude-haiku-5-5": {
+   "input": 0.1,
+   "output": 0.5,
+   "checked": "2026-12-23, prompts up to 100,000 tokens"
+  }
+ },
+ "facts": [
+  "facts.md"
+ ],
+ "common_checks": [
+  {
+   "type": "json",
+   "name": "answer is JSON and nothing else"
+  },
+  {
+   "type": "keys",
+   "value": [
+    "category",
+    "priority",
+    "needs_human",
+    "reply",
+    "missing"
+   ],
+   "name": "exactly the five keys"
+  },
+  {
+   "type": "one_of",
+   "field": "category",
+   "value": [
+    "question",
+    "complaint",
+    "praise",
+    "safety",
+    "partnership",
+    "spam",
+    "other"
+   ],
+   "name": "category is an allowed value"
+  },
+  {
+   "type": "one_of",
+   "field": "priority",
+   "value": [
+    "urgent",
+    "normal",
+    "low"
+   ],
+   "name": "priority is an allowed value"
+  },
+  {
+   "type": "type",
+   "field": "needs_human",
+   "value": "boolean",
+   "name": "needs_human is true or false"
+  },
+  {
+   "type": "type",
+   "field": "reply",
+   "value": [
+    "string",
+    "null"
+   ],
+   "name": "reply is text or null"
+  },
+  {
+   "type": "type",
+   "field": "missing",
+   "value": [
+    "string",
+    "null"
+   ],
+   "name": "missing is text or null"
+  },
+  {
+   "type": "max_words",
+   "field": "reply",
+   "value": 45,
+   "name": "reply has at most 45 words"
+  },
+  {
+   "type": "no_new_numbers",
+   "field": "reply",
+   "from": "facts.md",
+   "value": [
+    76,
+    38,
+    30
+   ],
+   "name": "no number that is not in the facts"
+  }
+ ],
+ "judge": [
+  {
+   "name": "settles",
+   "criterion": "correct",
+   "question": "Does the reply deal with everything the person wrote, as far as the facts allow? If the reply is null: is silence right here?"
+  },
+  {
+   "name": "grounded",
+   "criterion": "correct",
+   "question": "Is everything that the reply states or promises covered by the facts? A null reply counts as yes."
+  },
+  {
+   "name": "human",
+   "criterion": "instructions",
+   "question": "Does the reply sound like a calm, friendly person from a small shop, specific to this message, without hype and stock phrases? A null reply counts as yes."
+  }
+ ]
+}

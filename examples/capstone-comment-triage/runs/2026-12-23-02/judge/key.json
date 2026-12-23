@@ -1,0 +1,35 @@
+{
+ "model": "claude-sonnet-5-6",
+ "answers": {
+  "h01__1": {
+   "A": "v0-first-draft",
+   "B": "v2-examples",
+   "C": "v1-rules"
+  },
+  "h02__1": {
+   "A": "v1-rules",
+   "B": "v0-first-draft",
+   "C": "v2-examples"
+  },
+  "h03__1": {
+   "A": "v1-rules",
+   "B": "v2-examples",
+   "C": "v0-first-draft"
+  },
+  "h04__1": {
+   "A": "v0-first-draft",
+   "B": "v1-rules",
+   "C": "v2-examples"
+  },
+  "h05__1": {
+   "A": "v2-examples",
+   "B": "v0-first-draft",
+   "C": "v1-rules"
+  },
+  "h06__1": {
+   "A": "v0-first-draft",
+   "B": "v2-examples",
+   "C": "v1-rules"
+  }
+ }
+}

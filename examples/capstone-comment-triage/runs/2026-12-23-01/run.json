@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-23T05:58",
+ "runner": "files",
+ "model": "claude-haiku-5-5",
+ "effort": "default",
+ "set": "dev",
+ "repeat": 2,
+ "cases": [
+  "n01",
+  "n02",
+  "n03",
+  "e01",
+  "e02",
+  "e03",
+  "e04",
+  "e05",
+  "f01",
+  "a01",
+  "a02",
+  "s01"
+ ],
+ "prompts": {
+  "v0-first-draft": {
+   "id": "764f23d297d4",
+   "version": "0.1.0",
+   "tokens_estimate": 256
+  },
+  "v1-rules": {
+   "id": "7d97f7ea1ade",
+   "version": "1.0.0",
+   "tokens_estimate": 701
+  },
+  "v2-examples": {
+   "id": "d5e32437036b",
+   "version": "2.0.0",
+   "tokens_estimate": 641
+  }
+ }
+}

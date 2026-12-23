@@ -1,0 +1,50 @@
+{
+ "v1-rules": {
+  "score": 96.5,
+  "blocked": false,
+  "test_set": "6e569678",
+  "correct": 0.997,
+  "instructions": 0.9653,
+  "format": 1.0,
+  "consistency": 1.0,
+  "must": [],
+  "answers": 24,
+  "errors": 0,
+  "measured_tokens": false,
+  "raw_tokens": 801.9583,
+  "raw_latency": 6982.5,
+  "raw_cost": null
+ },
+ "v2-examples": {
+  "score": 95.0,
+  "blocked": false,
+  "test_set": "6e569678",
+  "correct": 0.9766,
+  "instructions": 0.9132,
+  "format": 1.0,
+  "consistency": 1.0,
+  "must": [],
+  "answers": 24,
+  "errors": 0,
+  "measured_tokens": false,
+  "raw_tokens": 740.5,
+  "raw_latency": 6640.5,
+  "raw_cost": null
+ },
+ "v0-first-draft": {
+  "score": 79.5,
+  "blocked": false,
+  "test_set": "6e569678",
+  "correct": 0.9002,
+  "instructions": 0.4132,
+  "format": 0.8631,
+  "consistency": 0.9315,
+  "must": [],
+  "answers": 24,
+  "errors": 0,
+  "measured_tokens": false,
+  "raw_tokens": 439.5833,
+  "raw_latency": 8322.5,
+  "raw_cost": null
+ }
+}
