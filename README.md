@@ -54,3 +54,7 @@ The worked case compares three versions of one prompt that sorts comments for an
 Details and limits: [case study](examples/capstone-comment-triage/case-study.md).
 
 **Not measured:** the other example prompts, and `prompt_lab.py` against the live services. Its API runners were tested with local stand-ins only. Model facts were last checked on 2026-12-23.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
